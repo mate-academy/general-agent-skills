@@ -1,0 +1,13 @@
+{
+  "name": "general-agent-skills",
+  "version": "1.0.0",
+  "description": "Shared automation skills for Mate academy — reimbursement, expense reports, and more",
+  "author": {
+    "name": "Mate academy",
+    "url": "https://github.com/mate-academy"
+  },
+  "homepage": "https://github.com/mate-academy/general-agent-skills",
+  "repository": "https://github.com/mate-academy/general-agent-skills",
+  "license": "MIT",
+  "keywords": ["mate-academy", "skills", "automation", "reimbursement"]
+}
